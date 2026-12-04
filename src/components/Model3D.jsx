@@ -3,13 +3,13 @@ import { useGLTF, OrbitControls, Float, ContactShadows, Environment } from "@rea
 import { Suspense } from "react"
 
 function Model() {
-    const { scene } = useGLTF("/pharmacy/model.glb")
+    const { scene } = useGLTF(`${import.meta.env.BASE_URL}model.glb`)
     
     return (
         <primitive 
             object={scene} 
-            scale={1.8} 
-            position={[0, -1, 0]} 
+            scale={1.1} 
+            position={[0, -0.6, 0]} 
             rotation={[0, -0.5, 0]} 
         />
     )
@@ -20,7 +20,7 @@ export default function Model3D() {
         <div className="w-full h-full cursor-grab active:cursor-grabbing">
             <Canvas 
                 shadows 
-                camera={{ position: [0, 0, 5], fov: 35 }}
+                camera={{ position: [0, 0, 6.5], fov: 35 }}
                 gl={{ antialias: true, alpha: true }}
             >
                 <ambientLight intensity={0.5} />
@@ -39,7 +39,7 @@ export default function Model3D() {
                     <Environment preset="city" />
                     
                     <ContactShadows 
-                        position={[0, -1.5, 0]} 
+                        position={[0, -1.2, 0]} 
                         opacity={0.4} 
                         scale={10} 
                         blur={2} 

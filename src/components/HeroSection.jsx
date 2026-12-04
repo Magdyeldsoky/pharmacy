@@ -5,19 +5,19 @@ import Model3D from "./Model3D"
 
 export default function HeroSection() {
     return (
-        <section className="relative w-full h-screen flex items-center overflow-hidden bg-background">
+        <section className="relative flex min-h-[calc(100svh-4rem)] w-full flex-col overflow-hidden bg-background md:flex-row md:items-center">
             
-            <div className="absolute inset-0 z-10">
+            <div className="relative z-10 order-2 h-[48svh] w-full md:absolute md:inset-y-0 md:right-0 md:order-none md:h-full md:w-[62%]">
                 <Model3D />
             </div>
 
-            <div className="absolute inset-0 z-15 bg-gradient-to-r from-background via-background/20 to-transparent pointer-events-none" />
+            <div className="pointer-events-none absolute inset-0 z-10 hidden bg-gradient-to-r from-background via-background/40 to-transparent md:block" />
 
             <motion.div 
                 initial={{ opacity: 0, x: -50 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 1, ease: "circOut" }}
-                className="relative z-20 w-full md:w-[50%] px-8 md:px-24 flex flex-col justify-center"
+                className="relative z-20 order-1 flex w-full flex-col justify-center px-6 pb-4 pt-12 sm:px-10 md:order-none md:w-[50%] md:px-16 md:py-0 lg:px-24"
             >
                 <motion.div
                     initial={{ opacity: 0, scale: 0.9 }}
@@ -29,27 +29,27 @@ export default function HeroSection() {
                 </motion.div>
 
                 <motion.h1 
-                    className="text-6xl md:text-8xl font-black mb-6 leading-[0.9] tracking-tighter text-foreground"
+                    className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black mb-6 leading-[0.9] tracking-tighter text-foreground"
                 >
                     Creative <br/>
                     <span className="text-primary italic">Pharmacy</span>
                 </motion.h1>
 
                 <motion.p 
-                    className="text-muted-foreground mb-10 text-xl max-w-md leading-snug"
+                    className="text-muted-foreground mb-8 text-lg md:text-xl max-w-md leading-snug"
                 >
                     Elevating your wellness journey with cutting-edge medical care and expert consultation.
                 </motion.p>
 
                 <div className="flex items-center gap-4">
-                    <Button size="lg" className="rounded-full h-16 px-10 text-xl shadow-2xl shadow-primary/40 group">
+                    <Button size="lg" className="rounded-full h-14 md:h-16 px-8 md:px-10 text-lg md:text-xl shadow-2xl shadow-primary/40 group">
                         Get Started
                         <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={24} />
                     </Button>
                 </div>
             </motion.div>
 
-            <div className="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 hidden md:block">
+            <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-20 hidden md:block">
                 <motion.div 
                     animate={{ y: [0, 10, 0] }}
                     transition={{ repeat: Infinity, duration: 2 }}

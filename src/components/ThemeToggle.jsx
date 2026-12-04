@@ -20,6 +20,7 @@ export default function ThemeToggle() {
             variant="ghost"
             size="icon"
             onClick={() => setDark(!dark)}
+            aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
             className="relative w-10 h-10 rounded-full bg-accent/50 hover:bg-accent overflow-hidden"
         >
             <AnimatePresence mode="wait">
