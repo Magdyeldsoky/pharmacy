@@ -2,7 +2,6 @@ import { useState } from "react"
 import { Link } from "react-router-dom"
 import { motion } from "framer-motion"
 import { Plus, Check, AlertTriangle } from "lucide-react"
-import CategoryIcon from "./CategoryIcon"
 import { useCart } from "@/context/CartContext"
 import { egp } from "@/lib/format"
 import { categories } from "@/data/medicines"
@@ -43,7 +42,15 @@ export default function MedicineCard({ medicine, index = 0 }) {
             >
                 <div className="relative flex h-36 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-primary/10 via-accent/40 to-secondary/60">
                     <div className="absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(circle_at_50%_120%,var(--color-primary),transparent_60%)] opacity-10" />
-                    <CategoryIcon name={category?.icon} className="h-14 w-14 text-primary transition-transform duration-300 group-hover:scale-110" />
+                    <img
+                        src={`${import.meta.env.BASE_URL}products/${medicine.formKey}.webp`}
+                        alt={`${medicine.name} ${medicine.form}`}
+                        width="640"
+                        height="480"
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-contain p-3 transition-transform duration-300 group-hover:scale-105"
+                    />
                     {medicine.rx && (
                         <span className="absolute left-2 top-2 rounded-full border border-destructive/30 bg-background/90 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-destructive">
                             Rx

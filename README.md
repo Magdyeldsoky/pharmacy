@@ -28,6 +28,10 @@ Medicines whose leaflet dose could not be verified are deliberately left out of 
 
 Prices, stock levels and the pharmacy's address are illustrative demo data.
 
+## About the product images
+
+Every product image is a render of a 3D model built for this project (`src/dev/ProductShots.jsx`), captured once and saved as a small WebP. They are not photographs and not stock images, so there is no third-party licence to honour, no brand packaging and no risk of an image implying a real product. The same scene, lighting and palette are used for the home page still life, which is why the catalogue and the hero look like one set.
+
 ## Tech
 
 React 19, Vite, Tailwind CSS v4, shadcn-style UI primitives, Framer Motion, Three.js / react-three-fiber, React Router, lucide-react.

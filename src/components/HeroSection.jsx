@@ -1,12 +1,13 @@
 import { Link } from "react-router-dom"
 import { ArrowRight, ShieldCheck, Truck, Stethoscope, Pill, Store } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { Suspense, lazy } from "react"
+import { Suspense, lazy, useState } from "react"
 import { motion } from "framer-motion"
 
 const Model3D = lazy(() => import("./Model3D"))
 
 export default function HeroSection() {
+    const [modelReady, setModelReady] = useState(false)
     return (
         <section className="relative flex min-h-[calc(100svh-4rem)] w-full flex-col overflow-hidden bg-background md:flex-row md:items-center">
             <div className="relative z-10 order-2 h-[46svh] w-full md:absolute md:inset-y-0 md:right-0 md:order-none md:h-full md:w-[58%]">
@@ -14,9 +15,16 @@ export default function HeroSection() {
                     <div className="absolute h-[62%] w-[62%] rounded-full bg-primary/15 blur-3xl" />
                     <Pill className="h-56 w-56 rotate-12 text-primary/[0.08] md:h-72 md:w-72" strokeWidth={1} />
                 </div>
+                <img
+                    src={`${import.meta.env.BASE_URL}products/hero.webp`}
+                    alt="A medicine box, a syrup bottle and a blister strip"
+                    width="1200"
+                    height="900"
+                    className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-700 ${modelReady ? "opacity-0" : "opacity-100"}`}
+                />
                 <div className="relative h-full w-full">
                     <Suspense fallback={<div className="h-full w-full" />}>
-                        <Model3D />
+                        <Model3D onReady={() => setModelReady(true)} />
                     </Suspense>
                 </div>
             </div>

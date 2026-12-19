@@ -2,7 +2,6 @@ import { useState } from "react"
 import { Link, useParams } from "react-router-dom"
 import { motion } from "framer-motion"
 import { ArrowLeft, Plus, Minus, ShoppingCart, AlertTriangle, Truck, ShieldCheck, Info, FileText, Calculator as CalcIcon } from "lucide-react"
-import CategoryIcon from "@/components/CategoryIcon"
 import MedicineCard from "@/components/MedicineCard"
 import DoseCalculator from "@/components/DoseCalculator"
 import { useCart } from "@/context/CartContext"
@@ -66,7 +65,13 @@ export default function MedicineDetail() {
                     className="h-fit rounded-3xl border border-border bg-card p-5 md:p-7 lg:sticky lg:top-24"
                 >
                     <div className="relative flex h-64 items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-br from-primary/10 via-accent/40 to-secondary/60 md:h-80">
-                        <CategoryIcon name={category?.icon} className="h-24 w-24 text-primary" />
+                        <img
+                            src={`${import.meta.env.BASE_URL}products/${medicine.formKey}.webp`}
+                            alt={`${medicine.name} ${medicine.form}`}
+                            width="640"
+                            height="480"
+                            className="h-full w-full object-contain p-6"
+                        />
                         {medicine.rx && (
                             <span className="absolute left-3 top-3 rounded-full border border-destructive/30 bg-background/90 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-destructive">
                                 Prescription only

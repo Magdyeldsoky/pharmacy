@@ -136,7 +136,7 @@ function Capsule({ position, rotation }) {
     )
 }
 
-function StillLife() {
+export function StillLife() {
     return (
         <group>
             <SyrupBottle position={[-0.72, 0.12, -0.55]} rotation={[0, 0.35, 0]} />
@@ -148,13 +148,16 @@ function StillLife() {
     )
 }
 
-export default function Model3D() {
+export default function Model3D({ onReady }) {
     return (
         <div className="h-full w-full cursor-grab active:cursor-grabbing">
             <Canvas
                 shadows
                 camera={{ position: [0, 0.35, 6.4], fov: 34 }}
                 gl={{ antialias: true, alpha: true }}
+                onCreated={() => {
+                    requestAnimationFrame(() => requestAnimationFrame(() => onReady?.()))
+                }}
             >
                 <ambientLight intensity={0.75} />
                 <directionalLight position={[6, 8, 6]} intensity={1.5} castShadow shadow-mapSize={[1024, 1024]} />

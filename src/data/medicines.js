@@ -18,6 +18,7 @@ export const categories = [
 export const medicines = [
   {
     id: "paracetamol-500",
+    formKey: "tablet",
     name: "Paracetamol",
     form: "Tablet",
     strength: "500 mg",
@@ -65,6 +66,7 @@ export const medicines = [
   },
   {
     id: "ibuprofen-400",
+    formKey: "tablet",
     name: "Ibuprofen",
     form: "Tablet",
     strength: "400 mg",
@@ -110,6 +112,7 @@ export const medicines = [
   },
   {
     id: "cetirizine-10",
+    formKey: "tablet",
     name: "Cetirizine",
     form: "Tablet",
     strength: "10 mg",
@@ -146,6 +149,7 @@ export const medicines = [
   },
   {
     id: "loratadine-10",
+    formKey: "tablet",
     name: "Loratadine",
     form: "Tablet",
     strength: "10 mg",
@@ -181,6 +185,7 @@ export const medicines = [
   },
   {
     id: "ors-sachets",
+    formKey: "sachet",
     name: "Oral Rehydration Salts",
     form: "Sachet",
     strength: "20.5 g (WHO formula)",
@@ -225,6 +230,7 @@ export const medicines = [
   },
   {
     id: "zinc-syrup",
+    formKey: "syrup",
     name: "Zinc Sulfate",
     form: "Syrup",
     strength: "20 mg/5 ml",
@@ -262,6 +268,7 @@ export const medicines = [
   // ---- rest of the catalogue ----
   {
     id: "amoxicillin-500",
+    formKey: "capsule",
     name: "Amoxicillin",
     form: "Capsule",
     strength: "500 mg",
@@ -284,6 +291,7 @@ export const medicines = [
   },
   {
     id: "cold-flu-combo",
+    formKey: "capsule",
     name: "Cold & Flu Relief",
     form: "Capsule",
     strength: "Paracetamol 500 mg + Pseudoephedrine 30 mg",
@@ -306,6 +314,7 @@ export const medicines = [
   },
   {
     id: "cough-syrup",
+    formKey: "syrup",
     name: "Dry Cough Syrup",
     form: "Syrup",
     strength: "15 mg/5 ml",
@@ -328,6 +337,7 @@ export const medicines = [
   },
   {
     id: "saline-nasal",
+    formKey: "spray",
     name: "Saline Nasal Spray",
     form: "Spray",
     strength: "0.65% sodium chloride",
@@ -349,6 +359,7 @@ export const medicines = [
   },
   {
     id: "omeprazole-20",
+    formKey: "capsule",
     name: "Omeprazole",
     form: "Capsule",
     strength: "20 mg",
@@ -371,6 +382,7 @@ export const medicines = [
   },
   {
     id: "antacid-suspension",
+    formKey: "syrup",
     name: "Antacid Suspension",
     form: "Suspension",
     strength: "Aluminium/Magnesium hydroxide",
@@ -393,6 +405,7 @@ export const medicines = [
   },
   {
     id: "vitamin-d3",
+    formKey: "softgel",
     name: "Vitamin D3",
     form: "Softgel",
     strength: "50,000 IU",
@@ -415,6 +428,7 @@ export const medicines = [
   },
   {
     id: "iron-folic",
+    formKey: "tablet",
     name: "Iron + Folic Acid",
     form: "Tablet",
     strength: "Ferrous sulfate 200 mg + folic acid 400 mcg",
@@ -437,6 +451,7 @@ export const medicines = [
   },
   {
     id: "vitamin-c-1000",
+    formKey: "effervescent",
     name: "Vitamin C",
     form: "Effervescent tablet",
     strength: "1000 mg",
@@ -459,6 +474,7 @@ export const medicines = [
   },
   {
     id: "calcium-d3",
+    formKey: "tablet",
     name: "Calcium + Vitamin D3",
     form: "Tablet",
     strength: "600 mg + 400 IU",
@@ -480,6 +496,7 @@ export const medicines = [
   },
   {
     id: "sunscreen-spf50",
+    formKey: "tube",
     name: "Sunscreen Fluid",
     form: "Lotion",
     strength: "SPF 50+",
@@ -502,6 +519,7 @@ export const medicines = [
   },
   {
     id: "moisturiser",
+    formKey: "tube",
     name: "Ceramide Moisturiser",
     form: "Cream",
     strength: "Fragrance-free",
@@ -523,6 +541,7 @@ export const medicines = [
   },
   {
     id: "diclofenac-gel",
+    formKey: "tube",
     name: "Diclofenac Gel",
     form: "Gel",
     strength: "1%",
@@ -545,6 +564,7 @@ export const medicines = [
   },
   {
     id: "chlorpheniramine",
+    formKey: "tablet",
     name: "Chlorpheniramine",
     form: "Tablet",
     strength: "4 mg",
@@ -567,6 +587,7 @@ export const medicines = [
   },
   {
     id: "baby-paracetamol",
+    formKey: "drops",
     name: "Infant Paracetamol Drops",
     form: "Oral drops",
     strength: "100 mg/ml",
@@ -589,6 +610,7 @@ export const medicines = [
   },
   {
     id: "baby-formula",
+    formKey: "tin",
     name: "Infant Formula Stage 1",
     form: "Powder",
     strength: "0-6 months",
@@ -611,6 +633,7 @@ export const medicines = [
   },
   {
     id: "thermometer",
+    formKey: "thermometer",
     name: "Digital Thermometer",
     form: "Device",
     strength: "Flexible tip",
@@ -632,6 +655,7 @@ export const medicines = [
   },
   {
     id: "bp-monitor",
+    formKey: "monitor",
     name: "Blood Pressure Monitor",
     form: "Device",
     strength: "Upper arm, automatic",
@@ -653,6 +677,7 @@ export const medicines = [
   },
   {
     id: "glucose-strips",
+    formKey: "tin",
     name: "Blood Glucose Test Strips",
     form: "Strips",
     strength: "50 strips",
@@ -674,6 +699,7 @@ export const medicines = [
   },
   {
     id: "first-aid-kit",
+    formKey: "kit",
     name: "Family First Aid Kit",
     form: "Kit",
     strength: "45 pieces",
@@ -695,6 +721,7 @@ export const medicines = [
   },
   {
     id: "hand-sanitizer",
+    formKey: "pump",
     name: "Alcohol Hand Gel",
     form: "Gel",
     strength: "70% ethanol",
@@ -715,6 +742,7 @@ export const medicines = [
   },
   {
     id: "multivitamin",
+    formKey: "tablet",
     name: "Daily Multivitamin",
     form: "Tablet",
     strength: "26 vitamins & minerals",
@@ -735,6 +763,7 @@ export const medicines = [
   },
   {
     id: "omega-3",
+    formKey: "softgel",
     name: "Omega-3 Fish Oil",
     form: "Softgel",
     strength: "1000 mg (EPA/DHA)",
