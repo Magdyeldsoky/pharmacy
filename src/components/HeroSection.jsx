@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import { ArrowRight, ShieldCheck, Truck, Stethoscope, Pill } from "lucide-react"
+import { ArrowRight, ShieldCheck, Truck, Stethoscope, Pill, Store } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Suspense, lazy } from "react"
 import { motion } from "framer-motion"
@@ -35,8 +35,8 @@ export default function HeroSection() {
                     transition={{ delay: 0.2 }}
                     className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary"
                 >
-                    <ShieldCheck className="h-4 w-4" />
-                    Licensed pharmacy in Suez
+                    <Store className="h-4 w-4" />
+                    Pharmacy storefront demo
                 </motion.div>
 
                 <h1 className="mb-5 text-5xl font-black leading-[0.92] tracking-tighter text-foreground sm:text-6xl md:text-7xl lg:text-[5.2rem]">
@@ -46,8 +46,8 @@ export default function HeroSection() {
                 </h1>
 
                 <p className="mb-8 max-w-md text-lg leading-snug text-muted-foreground md:text-xl">
-                    Browse what is actually on our shelves, check the leaflet dose for your weight and age, and have it
-                    delivered across Suez the same day. A pharmacist checks every prescription before it leaves.
+                    Browse the shelves, check the leaflet dose for your weight and age, and put an order together.
+                    Items marked Rx wait for a pharmacist, and the cart works out delivery before you commit.
                 </p>
 
                 <div className="flex flex-wrap items-center gap-3">
@@ -64,13 +64,13 @@ export default function HeroSection() {
 
                 <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs font-semibold text-muted-foreground">
                     <span className="inline-flex items-center gap-2">
-                        <Stethoscope className="h-4 w-4 text-primary" /> Pharmacist on duty
+                        <Stethoscope className="h-4 w-4 text-primary" /> Prescription checks
                     </span>
                     <span className="inline-flex items-center gap-2">
-                        <Truck className="h-4 w-4 text-primary" /> Same-day delivery
+                        <Truck className="h-4 w-4 text-primary" /> Delivery in the cart
                     </span>
                     <span className="inline-flex items-center gap-2">
-                        <ShieldCheck className="h-4 w-4 text-primary" /> Prescription checked
+                        <ShieldCheck className="h-4 w-4 text-primary" /> Leaflet-sourced doses
                     </span>
                 </div>
             </motion.div>

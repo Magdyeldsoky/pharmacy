@@ -8,16 +8,16 @@ import CategoryIcon from "@/components/CategoryIcon"
 import { categories, featuredMedicines, medicines } from "@/data/medicines"
 
 const trust = [
-    { icon: ShieldCheck, title: "Licensed pharmacist", text: "Every prescription is checked by a pharmacist before it is dispensed." },
-    { icon: Truck, title: "Same-day delivery", text: "Order before 8pm and we deliver across Suez, free over 300 EGP." },
-    { icon: BadgeCheck, title: "Real stock", text: "What you see is what is on the shelf. No ordering into the void." },
-    { icon: Clock, title: "Open daily", text: "9:00 to 23:00, seven days a week, including public holidays." },
+    { icon: ShieldCheck, title: "Prescription checks", text: "Items marked Rx are held until a pharmacist reviews the prescription." },
+    { icon: BadgeCheck, title: "Leaflet doses", text: "Calculator doses come from the BNF and WHO guidance, with the source on every result." },
+    { icon: Truck, title: "Delivery maths", text: "Delivery is worked out in the cart, free over 300 EGP, with the total before you commit." },
+    { icon: Clock, title: "Light and dark", text: "Every page in both themes, from a 390px phone up to a wide desktop." },
 ]
 
 const steps = [
     { icon: Pill, title: "Pick your medicine", text: "Search the catalogue or browse by what is bothering you." },
     { icon: Calculator, title: "Check the dose", text: "Enter weight and age to see the leaflet dose before you give it." },
-    { icon: Stethoscope, title: "Ask the pharmacist", text: "Unsure? Call the counter and a pharmacist talks it through with you." },
+    { icon: Stethoscope, title: "Read the warnings", text: "Every product page lists the leaflet warnings before you add it to the cart." },
 ]
 
 export default function Home() {

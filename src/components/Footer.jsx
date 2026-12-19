@@ -13,12 +13,13 @@ export default function Footer() {
                         Creative Pharmacy
                     </div>
                     <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
-                        A neighbourhood pharmacy in Suez with a licensed pharmacist on duty, honest advice and
-                        delivery across the city. If a medicine needs a prescription, we will tell you before you order.
+                        A pharmacy storefront built as a portfolio piece: catalogue with live stock states, a cart with
+                        delivery maths, and a dose calculator sourced from the leaflet. The pharmacy, its address,
+                        prices and stock are invented for the demo.
                     </p>
                     <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-3 py-1.5 text-xs font-semibold text-primary">
                         <ShieldCheck className="h-4 w-4" />
-                        Licensed pharmacy · Suez, Egypt
+                        Demo project · not a real pharmacy
                     </div>
                 </div>
 
@@ -34,7 +35,7 @@ export default function Footer() {
                 </div>
 
                 <div>
-                    <h3 className="text-sm font-bold uppercase tracking-widest text-muted-foreground">Visit us</h3>
+                    <h3 className="text-sm font-bold uppercase tracking-widest text-muted-foreground">Store details (sample)</h3>
                     <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
                         <li className="flex gap-2"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> 14 El Geish Street, Suez</li>
                         <li className="flex gap-2"><Phone className="mt-0.5 h-4 w-4 shrink-0 text-primary" /> 062 000 0000</li>
