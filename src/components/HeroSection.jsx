@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import { ArrowRight, ShieldCheck, Truck, Stethoscope } from "lucide-react"
+import { ArrowRight, ShieldCheck, Truck, Stethoscope, Pill } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Suspense, lazy } from "react"
 import { motion } from "framer-motion"
@@ -10,9 +10,15 @@ export default function HeroSection() {
     return (
         <section className="relative flex min-h-[calc(100svh-4rem)] w-full flex-col overflow-hidden bg-background md:flex-row md:items-center">
             <div className="relative z-10 order-2 h-[46svh] w-full md:absolute md:inset-y-0 md:right-0 md:order-none md:h-full md:w-[58%]">
-                <Suspense fallback={<div className="h-full w-full" />}>
-                    <Model3D />
-                </Suspense>
+                <div className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden">
+                    <div className="absolute h-[62%] w-[62%] rounded-full bg-primary/15 blur-3xl" />
+                    <Pill className="h-56 w-56 rotate-12 text-primary/[0.08] md:h-72 md:w-72" strokeWidth={1} />
+                </div>
+                <div className="relative h-full w-full">
+                    <Suspense fallback={<div className="h-full w-full" />}>
+                        <Model3D />
+                    </Suspense>
+                </div>
             </div>
 
             <div className="pointer-events-none absolute inset-0 z-10 hidden bg-gradient-to-r from-background via-background/50 to-transparent md:block" />
