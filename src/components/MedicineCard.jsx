@@ -43,7 +43,7 @@ export default function MedicineCard({ medicine, index = 0 }) {
                 <div className="relative flex h-36 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-primary/10 via-accent/40 to-secondary/60">
                     <div className="absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(circle_at_50%_120%,var(--color-primary),transparent_60%)] opacity-10" />
                     <img
-                        src={`${import.meta.env.BASE_URL}products/${medicine.formKey}.webp`}
+                        src={`${import.meta.env.BASE_URL}products/${medicine.id}.webp`}
                         alt={`${medicine.name} ${medicine.form}`}
                         width="640"
                         height="480"

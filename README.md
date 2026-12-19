@@ -30,7 +30,7 @@ Prices, stock levels and the pharmacy's address are illustrative demo data.
 
 ## About the product images
 
-Every product image is a render of a 3D model built for this project (`src/dev/ProductShots.jsx`), captured once and saved as a small WebP. They are not photographs and not stock images, so there is no third-party licence to honour, no brand packaging and no risk of an image implying a real product. The same scene, lighting and palette are used for the home page still life, which is why the catalogue and the hero look like one set.
+Every product image is a render of a 3D model built for this project (`src/dev/ProductShots.jsx`), captured once per medicine and saved as a small WebP. Each medicine gets its own variant: the blister layout, pill shape and tint, capsule colours, bottle tint and cap colour all change from product to product, so a row of cards never repeats an image. The scene, lighting and palette stay fixed so the set reads as one. They are not photographs and not stock images, so there is no third-party licence to honour, no brand packaging and no risk of an image implying a real product. The same scene, lighting and palette are used for the home page still life, which is why the catalogue and the hero look like one set.
 
 ## Tech
 

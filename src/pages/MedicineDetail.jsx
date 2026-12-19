@@ -66,7 +66,7 @@ export default function MedicineDetail() {
                 >
                     <div className="relative flex h-64 items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-br from-primary/10 via-accent/40 to-secondary/60 md:h-80">
                         <img
-                            src={`${import.meta.env.BASE_URL}products/${medicine.formKey}.webp`}
+                            src={`${import.meta.env.BASE_URL}products/${medicine.id}.webp`}
                             alt={`${medicine.name} ${medicine.form}`}
                             width="640"
                             height="480"
